@@ -1,0 +1,398 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1000000000000000000001 /* MattePaperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000001 /* MattePaperApp.swift */; };
+		B1000000000000000000002 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000002 /* AppState.swift */; };
+		B1000000000000000000003 /* TextureKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000003 /* TextureKind.swift */; };
+		B1000000000000000000004 /* OverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000004 /* OverlayController.swift */; };
+		B1000000000000000000005 /* OverlayWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000005 /* OverlayWindow.swift */; };
+		B1000000000000000000006 /* OverlayContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000006 /* OverlayContentView.swift */; };
+		B1000000000000000000007 /* TextureEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000007 /* TextureEngine.swift */; };
+		B1000000000000000000008 /* ClassicMatte.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000008 /* ClassicMatte.swift */; };
+		B1000000000000000000009 /* WhisperWeave.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000009 /* WhisperWeave.swift */; };
+		B100000000000000000000A /* GlobalHotKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000000000000000000A /* GlobalHotKey.swift */; };
+		B100000000000000000000B /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000000000000000000B /* MenuBarView.swift */; };
+		B100000000000000000000C /* TexturePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000000000000000000C /* TexturePreview.swift */; };
+		B100000000000000000000D /* MetalNoiseGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000000000000000000D /* MetalNoiseGenerator.swift */; };
+		B100000000000000000000E /* SunbakedParchment.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000000000000000000E /* SunbakedParchment.swift */; };
+		B100000000000000000000F /* SaddleLinen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100000000000000000000F /* SaddleLinen.swift */; };
+		B1000000000000000000010 /* PaintersPress.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000010 /* PaintersPress.swift */; };
+		B1000000000000000000011 /* VellumMist.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000011 /* VellumMist.swift */; };
+		B1000000000000000000012 /* CarbonLedger.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000012 /* CarbonLedger.swift */; };
+		B1000000000000000000014 /* PowerMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000014 /* PowerMonitor.swift */; };
+		B1000000000000000000015 /* LocationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000015 /* LocationProvider.swift */; };
+		B1000000000000000000016 /* SolarCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000016 /* SolarCalculator.swift */; };
+		B1000000000000000000017 /* ScheduleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000017 /* ScheduleEngine.swift */; };
+		B1000000000000000000018 /* DisplayCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000018 /* DisplayCatalog.swift */; };
+		B1000000000000000000019 /* AppExclusion.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000000000000000000019 /* AppExclusion.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F3000000000000000000001 /* MattePaper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MattePaper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1000000000000000000001 /* MattePaperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MattePaperApp.swift; sourceTree = "<group>"; };
+		F1000000000000000000002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		F1000000000000000000003 /* TextureKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextureKind.swift; sourceTree = "<group>"; };
+		F1000000000000000000004 /* OverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayController.swift; sourceTree = "<group>"; };
+		F1000000000000000000005 /* OverlayWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindow.swift; sourceTree = "<group>"; };
+		F1000000000000000000006 /* OverlayContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayContentView.swift; sourceTree = "<group>"; };
+		F1000000000000000000007 /* TextureEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextureEngine.swift; sourceTree = "<group>"; };
+		F1000000000000000000008 /* ClassicMatte.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassicMatte.swift; sourceTree = "<group>"; };
+		F1000000000000000000009 /* WhisperWeave.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperWeave.swift; sourceTree = "<group>"; };
+		F100000000000000000000A /* GlobalHotKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKey.swift; sourceTree = "<group>"; };
+		F100000000000000000000B /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		F100000000000000000000C /* TexturePreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TexturePreview.swift; sourceTree = "<group>"; };
+		F100000000000000000000D /* MetalNoiseGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalNoiseGenerator.swift; sourceTree = "<group>"; };
+		F100000000000000000000E /* SunbakedParchment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunbakedParchment.swift; sourceTree = "<group>"; };
+		F100000000000000000000F /* SaddleLinen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaddleLinen.swift; sourceTree = "<group>"; };
+		F1000000000000000000010 /* PaintersPress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintersPress.swift; sourceTree = "<group>"; };
+		F1000000000000000000011 /* VellumMist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VellumMist.swift; sourceTree = "<group>"; };
+		F1000000000000000000012 /* CarbonLedger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarbonLedger.swift; sourceTree = "<group>"; };
+		F1000000000000000000014 /* PowerMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerMonitor.swift; sourceTree = "<group>"; };
+		F1000000000000000000015 /* LocationProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationProvider.swift; sourceTree = "<group>"; };
+		F1000000000000000000016 /* SolarCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SolarCalculator.swift; sourceTree = "<group>"; };
+		F1000000000000000000017 /* ScheduleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleEngine.swift; sourceTree = "<group>"; };
+		F1000000000000000000018 /* DisplayCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayCatalog.swift; sourceTree = "<group>"; };
+		F1000000000000000000019 /* AppExclusion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExclusion.swift; sourceTree = "<group>"; };
+		F2000000000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F2000000000000000000002 /* MattePaper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MattePaper.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		P0000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G0000000000000000000002 /* MattePaper */,
+				G0000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G0000000000000000000002 /* MattePaper */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000001 /* MattePaperApp.swift */,
+				G0000000000000000000003 /* Models */,
+				G0000000000000000000004 /* Overlay */,
+				G0000000000000000000005 /* Texture */,
+				G0000000000000000000009 /* Automation */,
+				G000000000000000000000A /* Context */,
+				G0000000000000000000006 /* Hotkey */,
+				G0000000000000000000007 /* UI */,
+				F2000000000000000000001 /* Info.plist */,
+				F2000000000000000000002 /* MattePaper.entitlements */,
+			);
+			path = MattePaper;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000002 /* AppState.swift */,
+				F1000000000000000000003 /* TextureKind.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000004 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000004 /* OverlayController.swift */,
+				F1000000000000000000005 /* OverlayWindow.swift */,
+				F1000000000000000000006 /* OverlayContentView.swift */,
+				F1000000000000000000018 /* DisplayCatalog.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000005 /* Texture */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000007 /* TextureEngine.swift */,
+				F100000000000000000000D /* MetalNoiseGenerator.swift */,
+				F1000000000000000000008 /* ClassicMatte.swift */,
+				F1000000000000000000009 /* WhisperWeave.swift */,
+				F100000000000000000000E /* SunbakedParchment.swift */,
+				F100000000000000000000F /* SaddleLinen.swift */,
+				F1000000000000000000010 /* PaintersPress.swift */,
+				F1000000000000000000011 /* VellumMist.swift */,
+				F1000000000000000000012 /* CarbonLedger.swift */,
+			);
+			path = Texture;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000009 /* Automation */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000014 /* PowerMonitor.swift */,
+				F1000000000000000000015 /* LocationProvider.swift */,
+				F1000000000000000000016 /* SolarCalculator.swift */,
+				F1000000000000000000017 /* ScheduleEngine.swift */,
+			);
+			path = Automation;
+			sourceTree = "<group>";
+		};
+		G000000000000000000000A /* Context */ = {
+			isa = PBXGroup;
+			children = (
+				F1000000000000000000019 /* AppExclusion.swift */,
+			);
+			path = Context;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000006 /* Hotkey */ = {
+			isa = PBXGroup;
+			children = (
+				F100000000000000000000A /* GlobalHotKey.swift */,
+			);
+			path = Hotkey;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000007 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F100000000000000000000B /* MenuBarView.swift */,
+				F100000000000000000000C /* TexturePreview.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F3000000000000000000001 /* MattePaper.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T0000000000000000000001 /* MattePaper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL000000000000000000002 /* Build configuration list for PBXNativeTarget "MattePaper" */;
+			buildPhases = (
+				P0000000000000000000001 /* Sources */,
+				P0000000000000000000002 /* Frameworks */,
+				P0000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MattePaper;
+			productName = MattePaper;
+			productReference = F3000000000000000000001 /* MattePaper.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PR000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					T0000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = CL000000000000000000001 /* Build configuration list for PBXProject "MattePaper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G0000000000000000000001;
+			productRefGroup = G0000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T0000000000000000000001 /* MattePaper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		P0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		P0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000000000000000000001 /* MattePaperApp.swift in Sources */,
+				B1000000000000000000002 /* AppState.swift in Sources */,
+				B1000000000000000000003 /* TextureKind.swift in Sources */,
+				B1000000000000000000004 /* OverlayController.swift in Sources */,
+				B1000000000000000000005 /* OverlayWindow.swift in Sources */,
+				B1000000000000000000006 /* OverlayContentView.swift in Sources */,
+				B1000000000000000000007 /* TextureEngine.swift in Sources */,
+				B1000000000000000000008 /* ClassicMatte.swift in Sources */,
+				B1000000000000000000009 /* WhisperWeave.swift in Sources */,
+				B100000000000000000000A /* GlobalHotKey.swift in Sources */,
+				B100000000000000000000B /* MenuBarView.swift in Sources */,
+				B100000000000000000000C /* TexturePreview.swift in Sources */,
+				B100000000000000000000D /* MetalNoiseGenerator.swift in Sources */,
+				B100000000000000000000E /* SunbakedParchment.swift in Sources */,
+				B100000000000000000000F /* SaddleLinen.swift in Sources */,
+				B1000000000000000000010 /* PaintersPress.swift in Sources */,
+				B1000000000000000000011 /* VellumMist.swift in Sources */,
+				B1000000000000000000012 /* CarbonLedger.swift in Sources */,
+				B1000000000000000000014 /* PowerMonitor.swift in Sources */,
+				B1000000000000000000015 /* LocationProvider.swift in Sources */,
+				B1000000000000000000016 /* SolarCalculator.swift in Sources */,
+				B1000000000000000000017 /* ScheduleEngine.swift in Sources */,
+				B1000000000000000000018 /* DisplayCatalog.swift in Sources */,
+				B1000000000000000000019 /* AppExclusion.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		BC000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = MattePaper/MattePaper.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MattePaper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mattepaper.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BC000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = MattePaper/MattePaper.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MattePaper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mattepaper.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL000000000000000000001 /* Build configuration list for PBXProject "MattePaper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC000000000000000000001 /* Debug */,
+				BC000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL000000000000000000002 /* Build configuration list for PBXNativeTarget "MattePaper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC000000000000000000003 /* Debug */,
+				BC000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PR000000000000000000001 /* Project object */;
+}
