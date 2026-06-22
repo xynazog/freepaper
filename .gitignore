@@ -13,6 +13,10 @@ xcuserdata/
 .build/
 .swiftpm/
 
+# Release artifacts
+dist/
+*.dmg
+
 # Misc
 *.moved-aside
 *.hmap
